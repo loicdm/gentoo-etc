@@ -3,3 +3,4 @@
 	directory = /var/db/repos/librewolf
 	directory = /var/db/repos/gentoo
 	directory = /var/db/repos/steam-overlay
+	directory = /var/db/repos/kde
