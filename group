@@ -69,3 +69,4 @@ openct:x:46:pcscd
 pcscd:x:47:
 lxc:x:358:
 plasmalogin:x:557:
+pcap:x:377:

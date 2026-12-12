@@ -17,7 +17,7 @@ audio:x:18:
 cdrom:x:19:
 dialout:x:20:
 tape:x:26:root
-video:x:27:root,sddm
+video:x:27:root,sddm,plasmalogin
 cdrw:x:80:
 usb:x:85:pcscd
 input:x:97:
